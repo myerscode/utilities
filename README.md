@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/utilities-banner-dark.png">
+  <img alt="utilities" src="art/utilities-banner-light.png">
+</picture>
+
 # Utilities
 > A collection of utility classes that make working with things much easier.
 
