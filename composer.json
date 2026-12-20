@@ -31,10 +31,15 @@
     }
   ],
   "require": {
-    "php": "^8.1",
-    "myerscode/utilities-bags": "^2.0",
-    "myerscode/utilities-files": "^2.0",
-    "myerscode/utilities-numbers": "^2.0",
-    "myerscode/utilities-strings": "^2.0"
+    "php": "^8.5",
+    "myerscode/utilities-bags": "^2026.1",
+    "myerscode/utilities-files": "^2026.1",
+    "myerscode/utilities-numbers": "^2026.1",
+    "myerscode/utilities-random": "^2026.1",
+    "myerscode/utilities-strings": "^2026.1",
+    "myerscode/utilities-web": "^2026.1"
+  },
+  "scripts": {
+    "security-audit": "@composer audit"
   }
 }
