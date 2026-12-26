@@ -31,7 +31,7 @@
     }
   ],
   "require": {
-    "php": "^8.5",
+    "php": "^8.6",
     "myerscode/utilities-bags": "^2026.1",
     "myerscode/utilities-files": "^2026.1",
     "myerscode/utilities-numbers": "^2026.1",
